@@ -59,7 +59,7 @@ def send_alert(subject, body, to_email="stakeholders@creditrust.com"):
     try:
         with smtplib.SMTP('smtp.gmail.com', 587) as server:
             server.starttls()
-            server.login('seid2015abdu@gmail.com', 'mit@0978308465')  # Replace with real credentials
+            server.login('email@gmail.com', 'password')  # Replace with real credentials
             server.sendmail(msg['From'], msg['To'], msg.as_string())
     except Exception as e:
         print(f"Email alert failed: {e}")
